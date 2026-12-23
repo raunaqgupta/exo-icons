@@ -1,6 +1,6 @@
 # Exo Icons
 
-A set of 332 crisp 15×15 icons for [Exo](https://github.com/raunaqgupta/exo-ds), 250 of them duo-tone. Based on [Radix Icons](https://github.com/radix-ui/icons).
+A set of 332 crisp 15×15 icons for [Exo](https://github.com/raunaqgupta/exo-ds), 99 of them duo-tone. Based on [Radix Icons](https://github.com/radix-ui/icons).
 
 ---
 
@@ -26,23 +26,13 @@ function MyComponent() {
 
 ## Duo-tone
 
-Both tones come from one color, `currentColor` or the `color` prop, so an icon follows the text around it in any theme:
+An icon has a second tone only if it has a clear main part and a supporting one, such as the guides around `border-left` or the arrow beside the letter in `font-size`. That's 99 of the 332 icons. The rest look the same as in Radix Icons.
 
-- **Areas** that the outline encloses are tinted at 20%.
-- **Secondary parts**, such as guide lines, dots and every other row, are drawn at 50%. Black at 50% on white has a contrast of about 4:1.
+- There are no fills. The lighter part is always something Radix already drew, and no shape has changed.
+- Both tones come from one color, `currentColor` or the `color` prop, so an icon follows the text around it in any theme. The lighter part is drawn at 50%; for black on white that's a contrast of about 4:1.
+- Company logos stay single-tone. Brand guidelines generally don't allow changing them.
 
-The outlines themselves are unchanged from Radix Icons.
-
-`pnpm duotone` adds the second tone to any single-tone SVG in `icons/` and updates its component. It skips icons that already have one. The choices for each icon are in [`scripts/duotone.config.mjs`](./scripts/duotone.config.mjs).
-
-### Icons kept as they were
-
-- **A single stroke or arrow: nothing is enclosed and there is no second part.** `arrow-bottom-left`, `arrow-bottom-right`, `arrow-down`, `arrow-left`, `arrow-right`, `arrow-top-left`, `arrow-top-right`, `arrow-up`, `border-solid`, `caret-down`, `caret-left`, `caret-right`, `caret-sort`, `caret-up`, `check`, `chevron-down`, `chevron-left`, `chevron-right`, `chevron-up`, `corner-bottom-left`, `corner-bottom-right`, `corner-top-left`, `corner-top-right`, `cross-1`, `cross-2`, `cursor-text`, `dash`, `divider-horizontal`, `divider-vertical`, `eye-closed`, `height`, `minus`, `plus`, `reset`, `size`, `slash`, `width`
-- **Solid on purpose: the shape is the whole icon, or the filled twin of an outlined icon.** `bookmark-filled`, `dot-filled`, `drawing-pin-filled`, `heart-filled`, `sewing-pin-filled`, `star-filled`, `triangle-down`, `triangle-left`, `triangle-right`, `triangle-up`
-- **Equal marks that only read together.** `border-dashed`, `border-dotted`, `component-placeholder`, `dots-horizontal`, `dots-vertical`
-- **A letterform or punctuation mark, which reads as one glyph.** `exclamation-mark`, `font-bold`, `font-family`, `font-italic`, `font-roman`, `heading`, `pilcrow`, `question-mark`, `quote`, `text`, `text-none`
-- **A company's logo. Their brand guidelines generally don't allow changed logos, and the MIT license doesn't cover trademarks.** `codesandbox-logo`, `discord-logo`, `figma-logo`, `framer-logo`, `github-logo`, `iconjar-logo`, `instagram-logo`, `linkedin-logo`, `modulz-logo`, `notion-logo`, `sketch-logo`, `stitches-logo`, `twitter-logo`, `vercel-logo`
-- **Radix already draws it with lighter tones.** `shadow`, `shadow-inner`, `shadow-none`, `shadow-outer`, `transparency-grid`
+[`scripts/duotone.config.mjs`](./scripts/duotone.config.mjs) lists every duo-tone icon and which part is lighter. `pnpm duotone` applies it to the SVGs in `icons/` and to their components, and skips icons that are already duo-tone.
 
 ## Contributing
 

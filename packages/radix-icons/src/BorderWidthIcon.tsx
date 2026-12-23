@@ -13,8 +13,10 @@ export const BorderWidthIcon = React.forwardRef<SVGSVGElement, IconProps>(
 				{...props}
 				ref={forwardedRef}
 			>
-				<path opacity=".5" d="M14,8h-13v-2h13z" fill={color} />
-				<path d="M14,12.75h-13v-2.5h13zM14,4h-13v-1h13z" fill={color} />
+				<path
+					d="M14 12.75H1V10.25H14V12.75ZM14 8H1V6H14V8ZM14 4H1V3H14V4Z"
+					fill={color}
+				/>
 			</svg>
 		);
 	},

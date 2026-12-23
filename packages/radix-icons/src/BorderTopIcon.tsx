@@ -13,12 +13,6 @@ export const BorderTopIcon = React.forwardRef<SVGSVGElement, IconProps>(
 				{...props}
 				ref={forwardedRef}
 			>
-				<path
-					fillRule="evenodd"
-					clipRule="evenodd"
-					d="M14 1.75L1 1.75L1 0.249999L14 0.25L14 1.75Z"
-					fill={color}
-				/>
 				<rect
 					opacity=".5"
 					x="8"
@@ -277,6 +271,12 @@ export const BorderTopIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					height="1"
 					rx=".5"
 					transform="rotate(-180 14 4)"
+					fill={color}
+				/>
+				<path
+					fillRule="evenodd"
+					clipRule="evenodd"
+					d="M14 1.75L1 1.75L1 0.249999L14 0.25L14 1.75Z"
 					fill={color}
 				/>
 			</svg>

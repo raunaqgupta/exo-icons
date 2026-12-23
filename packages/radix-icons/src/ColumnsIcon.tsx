@@ -14,12 +14,7 @@ export const ColumnsIcon = React.forwardRef<SVGSVGElement, IconProps>(
 				ref={forwardedRef}
 			>
 				<path
-					opacity=".5"
-					d="M6.15079,14h-1.30078v-13h1.30078zM14.1508,14h-1.3008v-13h1.3008z"
-					fill={color}
-				/>
-				<path
-					d="M2.15079,14h-1.30078v-13h1.30078zM10.1508,14h-1.30079v-13h1.30079z"
+					d="M2.15079 14H0.850006V1H2.15079V14ZM6.15079 14H4.85001V1H6.15079V14ZM10.1508 14H8.85001V1H10.1508V14ZM14.1508 14H12.85V1H14.1508V14Z"
 					fill={color}
 				/>
 			</svg>

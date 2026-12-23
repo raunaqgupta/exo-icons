@@ -13,12 +13,6 @@ export const SquareIcon = React.forwardRef<SVGSVGElement, IconProps>(
 				{...props}
 				ref={forwardedRef}
 			>
-				<path
-					opacity=".2"
-					d="M2,13h11v-11h-11z"
-					fill={color}
-					fillRule="evenodd"
-				/>
 				<path d="M14 14H1V1H14V14ZM2 13H13V2H2V13Z" fill={color} />
 			</svg>
 		);

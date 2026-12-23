@@ -2,13 +2,13 @@
 
 # Exo Icons
 
-A set of 332 crisp 15×15 icons for [Exo](https://github.com/raunaqgupta/exo-ds), 250 of them duo-tone. Based on [Radix Icons](https://github.com/radix-ui/icons).
+A set of 332 crisp 15×15 icons for [Exo](https://github.com/raunaqgupta/exo-ds), 99 of them duo-tone. Based on [Radix Icons](https://github.com/radix-ui/icons).
 
 ---
 
 ## Documentation
 
-See the [package README](./packages/radix-icons/README.md) for how to use the icons, how the two tones work and which icons have only one.
+See the [package README](./packages/radix-icons/README.md) for how to use the icons, how the two tones work and which icons have them.
 
 ## Authors
 
