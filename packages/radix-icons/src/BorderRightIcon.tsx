@@ -14,12 +14,13 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 				ref={forwardedRef}
 			>
 				<path
-					d="M13.25 1L13.25 14L14.75 14L14.75 1L13.25 1Z"
-					fill={color}
 					fillRule="evenodd"
 					clipRule="evenodd"
+					d="M13.25 1L13.25 14L14.75 14L14.75 1L13.25 1Z"
+					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -27,6 +28,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -34,6 +36,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -41,6 +44,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -48,6 +52,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -55,6 +60,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -62,6 +68,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -69,6 +76,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -76,6 +84,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -83,6 +92,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -90,6 +100,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -97,6 +108,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -104,6 +116,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -111,6 +124,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -118,6 +132,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -125,6 +140,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -132,6 +148,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -139,6 +156,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -146,6 +164,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -153,6 +172,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -160,6 +180,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -167,6 +188,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -174,6 +196,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -181,6 +204,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -188,6 +212,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"
@@ -195,6 +220,7 @@ export const BorderRightIcon = React.forwardRef<SVGSVGElement, IconProps>(
 					fill={color}
 				/>
 				<rect
+					opacity=".5"
 					width="1"
 					height="1"
 					rx=".5"

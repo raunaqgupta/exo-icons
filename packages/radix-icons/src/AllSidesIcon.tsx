@@ -14,7 +14,12 @@ export const AllSidesIcon = React.forwardRef<SVGSVGElement, IconProps>(
 				ref={forwardedRef}
 			>
 				<path
-					d="M7.5 14.25L5.25 12H9.75L7.5 14.25ZM3 9.75L0.75 7.5L3 5.25V9.75ZM14.25 7.5L12 9.75V5.25L14.25 7.5ZM9.75 3H5.25L7.5 0.75L9.75 3Z"
+					opacity=".5"
+					d="M3,9.75l-2.25,-2.25l2.25,-2.25zM14.25,7.5l-2.25,2.25v-4.5z"
+					fill={color}
+				/>
+				<path
+					d="M7.5,14.25l-2.25,-2.25h4.5zM9.75,3h-4.5l2.25,-2.25z"
 					fill={color}
 				/>
 			</svg>

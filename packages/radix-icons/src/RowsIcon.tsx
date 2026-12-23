@@ -14,7 +14,12 @@ export const RowsIcon = React.forwardRef<SVGSVGElement, IconProps>(
 				ref={forwardedRef}
 			>
 				<path
-					d="M14 12.8492L14 14.15L1 14.15L1 12.8492L14 12.8492ZM14 8.84921L14 10.15L1 10.15L1 8.84921L14 8.84921ZM14 4.84921L14 6.14999L1 6.14999L1 4.84921L14 4.84921ZM14 0.849213L14 2.14999L1 2.14999L1 0.849213L14 0.849213Z"
+					opacity=".5"
+					d="M14,12.8492v1.3008h-13v-1.3008zM14,4.84921v1.30078h-13v-1.30078z"
+					fill={color}
+				/>
+				<path
+					d="M14,8.84921v1.30079h-13v-1.30079zM14,0.84921v1.30078h-13v-1.30078z"
 					fill={color}
 				/>
 			</svg>
